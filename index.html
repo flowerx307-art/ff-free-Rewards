@@ -1,137 +1,103 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FF Free Rewards</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FF Rewards</title>
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;background:#0b0b13;color:white;
- font-family:Arial,sans-serif;
-}
-header{
- background:linear-gradient(120deg,#ff6500,#ffb000);
- padding:24px 12px;text-align:center;
- color:#111;font-size:27px;font-weight:900;
-}
-nav{
- display:flex;justify-content:center;gap:18px;
- flex-wrap:wrap;background:#171721;padding:15px;
-}
-nav a{color:white;text-decoration:none;font-weight:bold}
-.hero{
- padding:55px 18px;text-align:center;
- background:radial-gradient(circle,#49200c,#0b0b13 70%);
-}
-h1{font-size:35px;color:#ff9c00}
-p{color:#ccc;line-height:1.6}
-.container{max-width:850px;margin:auto;padding:20px}
-.card{
- background:#191923;border:1px solid #39313a;
- border-radius:15px;padding:24px;margin:18px 0;
- text-align:center;
-}
-.card h2{color:#ff9c00}
-.btn{
- display:inline-block;background:#ff8500;
- color:#111;text-decoration:none;
- padding:13px 22px;border-radius:8px;
- font-weight:bold;margin-top:10px;
-}
-.btn:hover{background:#ffc04a}
-.grid{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
- gap:15px;
-}
-footer{
- background:#171721;text-align:center;
- padding:25px;color:#aaa;margin-top:30px;
-}
-.small{font-size:12px;color:#999}
+body{margin:0;background:#090b13;color:white;font-family:Arial}
+header{padding:22px;text-align:center;background:linear-gradient(90deg,#ff5900,#ffbd00);color:#111;font-size:27px;font-weight:900}
+.page{padding:25px 15px;text-align:center}
+.box{max-width:390px;margin:35px auto;background:#191d2a;border:1px solid #ff8500;border-radius:18px;padding:25px}
+h1,h2{color:#ff9c00}
+input,select{width:100%;padding:14px;margin:9px 0;border:0;border-radius:8px;font-size:15px}
+button,.btn{background:#ff8b00;color:#111;padding:13px 20px;border:0;border-radius:8px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;margin:7px}
+.social{width:100%;margin:8px 0}
+.google{background:white;color:#222}
+.facebook{background:#1877f2;color:white}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:600px;margin:25px auto}
+.item{background:#191d2a;border:1px solid #393b48;border-radius:15px;padding:22px 8px;cursor:pointer}
+.item:hover{border-color:#ff9500}
+.emoji{font-size:40px}
+#menu,#request{display:none}
+.note{font-size:12px;color:#aaa;line-height:1.5}
 </style>
 </head>
 <body>
-
 <header>🔥 FF FREE REWARDS 🔥</header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#diamonds">Diamonds</a>
-<a href="#rewards">Rewards</a>
-<a href="#redeem">Redeem</a>
-<a href="#contact">Contact</a>
-</nav>
-
-<section class="hero" id="home">
-<h1>WELCOME GAMERS!</h1>
-<p>Your Free Fire Gaming Rewards Hub</p>
-<p>Explore reward information, official events and redeem options.</p>
-<a class="btn" href="#rewards">EXPLORE REWARDS</a>
-</section>
-
-<div class="container">
-
-<section class="card" id="diamonds">
-<h2>💎 DIAMOND ZONE</h2>
-<p>Learn about official diamond offers and in-game events.</p>
-<a class="btn" href="https://ff.garena.com/" target="_blank">OFFICIAL WEBSITE</a>
-</section>
-
-<section id="rewards">
-<h2 style="text-align:center;color:#ff9c00">🎁 REWARD CENTER</h2>
-<div class="grid">
-<div class="card">
-<h2>🎁 Daily Rewards</h2>
-<p>Check daily login rewards and special events in your game.</p>
-</div>
-<div class="card">
-<h2>🏆 Special Events</h2>
-<p>Discover official Free Fire event announcements.</p>
-</div>
-<div class="card">
-<h2>🎟️ Redeem Rewards</h2>
-<p>Visit the official redemption website for eligible codes.</p>
-</div>
-<div class="card">
-<h2>🔥 Gaming Zone</h2>
-<p>Stay updated with Free Fire news and announcements.</p>
-</div>
-</div>
-</section>
-
-<section class="card" id="redeem">
-<h2>🎟️ REDEEM CODE CENTER</h2>
-<p>Have an official redeem code?</p>
-<p>Redeem it directly through Garena's official website.</p>
-<a class="btn" href="https://reward.ff.garena.com/" target="_blank">
-REDEEM NOW
-</a>
-<p class="small">Codes are subject to official availability and eligibility.</p>
-</section>
-
-<section class="card">
-<h2>🛡️ PLAY SAFE</h2>
-<p>Never share your Facebook password, OTP or account details.
-Use only official Garena websites for rewards and redemption.</p>
-</section>
-
-<section class="card" id="contact">
-<h2>📞 CONTACT & SUPPORT</h2>
-<p>For game-related support, visit the official Garena website.</p>
-<a class="btn" href="https://ff.garena.com/" target="_blank">
-VISIT GARENA
-</a>
-</section>
-
+<div class="page" id="login">
+ <div class="box">
+  <h1>WELCOME PLAYER</h1>
+  <p>Sign in to explore rewards</p>
+  <button class="social facebook" onclick="alert('Facebook official sign-in will be connected after secure OAuth setup.')">Continue with Facebook</button>
+  <button class="social google" onclick="alert('Google official sign-in will be connected after secure OAuth setup.')">Continue with Google</button>
+  <p class="note">These buttons are not connected to real authentication yet. Never enter your password on this demo page.</p>
+  <hr>
+  <p>Or continue with a nickname</p>
+  <input id="nickname" placeholder="Your gaming nickname">
+  <button onclick="loginNow()">CONTINUE</button>
+ </div>
 </div>
 
-<footer>
-🔥 FF FREE REWARDS 🔥
-<p class="small">Independent fan information website. Not affiliated with Garena.</p>
-</footer>
+<div class="page" id="menu">
+ <h1>WELCOME <span id="player"></span> 🔥</h1>
+ <p>SELECT YOUR REWARD</p>
+ <div class="grid">
+  <div class="item" onclick="choose('Free Diamonds')"><div class="emoji">💎</div><h3>FREE DIAMONDS</h3></div>
+  <div class="item" onclick="choose('Bundles')"><div class="emoji">🎁</div><h3>BUNDLES</h3></div>
+  <div class="item" onclick="choose('Emotes')"><div class="emoji">😎</div><h3>EMOTES</h3></div>
+  <div class="item" onclick="choose('Gun Skins')"><div class="emoji">🔫</div><h3>GUN SKINS</h3></div>
+  <div class="item" onclick="choose('Free Likes')"><div class="emoji">❤️</div><h3>FREE LIKES</h3></div>
+ </div>
+ <button onclick="logout()">LOG OUT</button>
+</div>
 
+<div class="page" id="request">
+ <div class="box">
+  <h2 id="selected"></h2>
+  <p>Submit your gift request</p>
+  <input id="uid" placeholder="Free Fire Player UID">
+  <input id="gameName" placeholder="Free Fire nickname">
+  <button onclick="submitRequest()">SUBMIT REQUEST</button>
+  <p class="note">Your request is not an automatic reward. Never share account passwords or OTPs.</p>
+  <button onclick="back()">BACK</button>
+ </div>
+</div>
+
+<script>
+let reward='';
+function loginNow(){
+ let n=document.getElementById('nickname').value.trim();
+ if(!n){alert('Enter your nickname');return}
+ document.getElementById('player').textContent=n;
+ document.getElementById('login').style.display='none';
+ document.getElementById('menu').style.display='block';
+}
+function choose(r){
+ reward=r;
+ document.getElementById('selected').textContent=r;
+ document.getElementById('menu').style.display='none';
+ document.getElementById('request').style.display='block';
+}
+function back(){
+ document.getElementById('request').style.display='none';
+ document.getElementById('menu').style.display='block';
+}
+function submitRequest(){
+ let uid=document.getElementById('uid').value.trim();
+ let name=document.getElementById('gameName').value.trim();
+ if(!uid||!name){alert('Enter UID and nickname');return}
+ alert('Request form demo completed! A secure request service must be connected to send it to the admin.');
+ document.getElementById('uid').value='';
+ document.getElementById('gameName').value='';
+ back();
+}
+function logout(){
+ document.getElementById('menu').style.display='none';
+ document.getElementById('login').style.display='block';
+}
+</script>
 </body>
 </html>
